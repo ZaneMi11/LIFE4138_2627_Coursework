@@ -1,0 +1,3 @@
+The required libraries to run script.R are:
+dplyr
+ggplot2
